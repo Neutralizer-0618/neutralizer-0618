@@ -30,5 +30,4 @@ Future directions include batch processing, motility ratio analysis, mean square
 ## Links
 
 * LinkedIn: [www.linkedin.com/in/hao-luan-0a25682b7]
-* Google Scholar: [[Add link](https://scholar.google.com/citations?user=Q3whQX0AAAAJ&hl=en&oi=ao)]
-* Personal website: [Coming soon]
+* Google Scholar: [https://scholar.google.com/citations?user=Q3whQX0AAAAJ&hl=en&oi=ao]
